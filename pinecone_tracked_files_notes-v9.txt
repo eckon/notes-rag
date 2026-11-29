@@ -177,6 +177,7 @@ private/path-of-exile/poe1_3-30.md@8c20a7dc98b9ed2c5666f7f46bb01fc98564a0b8f00ad
 private/path-of-exile/poe2.md@01e449cc180d6f2fc127a2528da3742f4a11627af76e51bbfd3a0ab5f812dc53
 private/path-of-exile/poe2_0-3.md@ba5cf52da8df047f47aadc37701970a263a999a1e64db9a72cac3091a76c20c7
 private/path-of-exile/poe2_0-5.md@a024b7025ba454d07b0bca426924eedd0bfc8ea7a95936d9d347b78dc8a59bef
+private/path-of-exile/poe2_1-0.md@d47b999321e1afb3cca556c1e884c7031f7314412340eb5539f2fc4dee5d47f9
 private/places.md@4b6ad1a941e6d350d721d94e197f8d3a9e1f2a1b1508fa7c9a177e19bc05d8a5
 private/presents.md@b48caf95544801346b3235915a99d073ad299458acd6c4af9e8b25a59dc15ca7
 private/programming.md@ae141acd45e6cbe1e4d05005a3699b0f7c0653661517dfc092f0813d0065814a
@@ -4597,6 +4598,7 @@ tasks/.archive/2026-11-25/work/try-using-pi-again.md@e31898e567513d2cb696e01e81f
 tasks/.archive/2026-11-26/work/fill-out-christmas-support.md@eb628ad80fc485671c0113d9edaaa272d6e0f4ede79064ef79b74064185dc569
 tasks/.archive/2026-11-26/work/swap-customer-numbers-for-special-case.md@de06788fda63a9539f66a7129db2d47575702dad6cc3a6ab33e7423ca07ca468
 tasks/.archive/2026-11-27/private/recharge-money-on-phone.md@1c2565299215a1236b5232857cd3915ad87776bc90a8753d37eea19ccac98eae
+tasks/.archive/2026-11-28/homelab/remove-anytype-after-laura-moved-all-data.md@c5e54129193cf0b6977899ba0083fd6b203917ea8917ddb309f989e84d1d2e56
 tasks/homelab/check-camera-classifications-and-align-them.md@18ec7e1387da1a374ebbb96c3db62e0b270009adab0f489c4877061d75328bfc
 tasks/homelab/setup-backup-for-git-and-point-private-notes-to-it.md@fe2d6a9c8a4ccb7e973cfec9330bb0649d9f4d6dcfdd4347769f300f458a3007
 tasks/private/check-with-luisa-etc-what-things-are-paid-now-in-dentist.md@09d48964dca96ffe15352472a7a0d5a1e2ea9c26468fb5077025f0c48ccecb68
