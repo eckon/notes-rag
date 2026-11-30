@@ -4601,6 +4601,7 @@ tasks/.archive/2026-11-27/private/recharge-money-on-phone.md@1c2565299215a1236b5
 tasks/.archive/2026-11-28/homelab/remove-anytype-after-laura-moved-all-data.md@c5e54129193cf0b6977899ba0083fd6b203917ea8917ddb309f989e84d1d2e56
 tasks/homelab/check-camera-classifications-and-align-them.md@18ec7e1387da1a374ebbb96c3db62e0b270009adab0f489c4877061d75328bfc
 tasks/homelab/setup-backup-for-git-and-point-private-notes-to-it.md@fe2d6a9c8a4ccb7e973cfec9330bb0649d9f4d6dcfdd4347769f300f458a3007
+tasks/homelab/try-running-a-fully-automatons-ai-agent-to-pr-setup-for-homelab-dashboard.md@b4095cfb572d63104dd35dc24fb9326d7d09f684336ce53b75907199b22b63d0
 tasks/private/check-with-luisa-etc-what-things-are-paid-now-in-dentist.md@09d48964dca96ffe15352472a7a0d5a1e2ea9c26468fb5077025f0c48ccecb68
 tasks/private/decide-for-archipelago-game-and-try-setup.md@f74cd2970ab15d99937cc88fc6f688cb71fbcc0338b68c56792cd9d3fd7bc772
 tasks/private/get-feet-appointment.md@1b7d92cd341917b4a4d25971b7d91b0bb063a422b4f17a78f9cb59a1f034983f
