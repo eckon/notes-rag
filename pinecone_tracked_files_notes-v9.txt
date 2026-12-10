@@ -1,7 +1,7 @@
 AGENTS.md@e07d09db033f9ad3400e42409a67e132fd9cd6cde9c4169bf0e631bc8e1ea7c0
 CLAUDE.md@e07d09db033f9ad3400e42409a67e132fd9cd6cde9c4169bf0e631bc8e1ea7c0
 README.md@23799826b57fa96082609c825fdd0f353415077c6f5f15a5d5669cffbc143368
-big-dutchman/agile/retro.md@38bb2e4223f62ef5c518170248e0236786132add24e3743d43830da7da5e8b5d
+big-dutchman/agile/retro.md@001269ce150ecb5a01976716160fc8a792e00b8d52b0e0be217b8fc6458bdedf
 big-dutchman/agile/scrum.md@bd363dd33e7d03f4b55a4c356dbacaa8f0a29046745a3927e4427568c4e5ba32
 big-dutchman/ai.md@58bfd04998066bdf76810033103ef5527bdfdf04ef75cd6bfd81ca67069e1ee3
 big-dutchman/apollo.md@6ef9258dec145ea3cec509cd75a2fbf39c821ed56bb13f5db2e07d0ccb45e2fb
@@ -29,7 +29,7 @@ big-dutchman/facility-management.md@6b71bd2acbf15d0c54580ed06970b2d9991d2d210975
 big-dutchman/farm-broker.md@f3aeca37978347d7a4543011fe7fea9bf3b703a3668dd8330e54530746aefcf0
 big-dutchman/farm-permissions.md@76df08bd574d532e5881e5b26b23e0eac5dc2a0116136ebad7f8812c15f11193
 big-dutchman/food.md@b4ffd929b11ff1c786ca58483e13b7bffa1f9ae1fadd659e5b6e7b7eb5935100
-big-dutchman/frontend.md@a73f8ef786da50b4d52631e8fbbd65ff0320c4f2b9c0c185f9eb5d8a4c25296f
+big-dutchman/frontend.md@dbb1ee0a7e9b5ced10e092124affce3724f84c4e833b0a52810db10bf3019765
 big-dutchman/gitlab.md@2d6c7974ef6efbd3040b4a2680f3d28a4dbdcb34be870362c048abd74e66b558
 big-dutchman/gitleak.md@0c51045e8f2c96f4c76d803cab0672702b08b170bc5ac645b50a3deafbbde7b8
 big-dutchman/glossary.md@953d7ef583ca5a41fd62c9ac97fcb7c87f74e2bdc54e9e627cac012e54b09c77
@@ -47,7 +47,7 @@ big-dutchman/linux.md@0af806404653765eff2bb06c7639036031ede57dc5c250b7ebe02e3de3
 big-dutchman/manager-talk.md@20b093703f2ce1dbfff3d9effb6625a3e8f872bcd07be306e67845dfdfb2a32c
 big-dutchman/office.md@1973788dcc8cb20d67fa6b5a0df7c7323b634dc6d10fcfc28fb4a64868d9c713
 big-dutchman/office365.md@6aa8f98796ab169773641c81cd02eb616e6003ae907afcb55e32a5b36c172d84
-big-dutchman/on-call-duty.md@95fdfdcbdf8acf027f39102e91eab73f1e11fa7ed706eea0735b729a9953fb74
+big-dutchman/on-call-duty.md@0a1f36b13bf87269e897a9055affeaa95d1e0ec60d3f2436383d620ffccb55fa
 big-dutchman/password.md@a7ba6c17cb1cefca997bc39bf5640a7fc700831ed9d985f4ce5abab9279550ee
 big-dutchman/phrase.md@b51fc4babe7df35c151308d16c69dd49d4d71e5fdfc64e92525905a5c320c338
 big-dutchman/remote-access.md@357f3bd80d025960c354b50a15b645c1de4cb64e47a394f47e0449be448529f6
@@ -669,7 +669,7 @@ tasks/.archive/2023-06-19/work/prepare-stuff-for-the-munich-visit.md@718e752f0f0
 tasks/.archive/2023-06-19/work/tell-jasmin-to-test-again-both-are-deployed.md@2af5c29385731fbc9d2ff5b76b933b982350577f16a5a594a05b5934e61f636b
 tasks/.archive/2023-06-19/work/update-semester-creation-in-care-to-be-neu-einschreiber.md@97e60081b0c765729e04fda8bd3742dd58c72c9370e879abf1fd92ba74fb426f
 tasks/.archive/2023-06-20/work/eitco.md@4832a8236f499cf4197b8b8a5dec4b4f4eae5379340772e247142a9cadc26afe
-tasks/.archive/2023-06-20/work/retro.md@6c8ea688b96e960afcd9c159ee2116ebd1e27f19a030f5766f54981cdc135bd3
+tasks/.archive/2023-06-20/work/retro.md@655c704b4b58e5e570a6c4fa0cea4b75c27b223ae2ecd52a27489715682d51c0
 tasks/.archive/2023-06-20/work/review.md@d71fef6ca26e439bb96057273ca6faa2f48c13f5537688c50e99d78ed70cd00e
 tasks/.archive/2023-06-21/work/do-a-general-meeting-with.md@3eccb34dd089a2d5a1fa0aa013e28bf01d2d97f1d1afcca166ca45f8b8b72927
 tasks/.archive/2023-06-21/work/john-talk.md@e0ba4dc42e331ab94898738212d167476d2def17adf2271af7b19a316eeb76fc
@@ -1116,7 +1116,7 @@ tasks/.archive/2023-11-14/private/write-the-moving-company-that-we-will-not-do-i
 tasks/.archive/2023-11-14/work/check-why-this-student-can-not-be-set-a-m30-message-manually.md@9b3a3f6e4190d3c5353e3e50848c481340d9a69ac6be716b1ea0dffcd2a21258
 tasks/.archive/2023-11-14/work/design-meeting.md@b31abecada4a8890a1cdae7db5a656305fced2ded9a07594dab623e00ed59123
 tasks/.archive/2023-11-14/work/go-over-johannes-pr.md@f85624fe3fad2895715c9e2dda1fe547b1b83d4eb8b98a15c9179cf7357bb121
-tasks/.archive/2023-11-14/work/retro.md@de8c5cbf6e39a4a38d0b0e4d67afd8378c32afadd3473fa14efc00c02f306f4f
+tasks/.archive/2023-11-14/work/retro.md@3af8798f46db37d947900f95c56b1dfd296dda7a81742515550dbc6db79dc51f
 tasks/.archive/2023-11-14/work/review.md@31b488dd6c40b97903251692e098b7b97a34eb6eebddd6344de5e6d556cfa020
 tasks/.archive/2023-11-15/work/create-a-ticket-and-look-quickly-into-it-about-the-open-status.md@2617e420946577537a941e28b75d2fc7b3a69025e1a7d4038df909303e58986f
 tasks/.archive/2023-11-15/work/create-a-ticket-for-a-quick-way-to-handle-duplicate-profiles-relinking-to-another-profile.md@8d29c82e8f5bff279d052d20523b1d50928e513a9aa4f545ef8ba7f1d5395657
@@ -2905,7 +2905,7 @@ tasks/.archive/2025-07-22/private/continue-with-my-custom-rag-ai-setup.md@2e7b6c
 tasks/.archive/2025-07-22/work/check-the-hendrik-take-over-task-meeting-if-i-just-dont-see-it-or-if-i-need-to-rescheudle-some.md@8604f371acdec29cacdc38966f1eb4bbb1126daae674dc21a88131f5356bafba
 tasks/.archive/2025-07-22/work/find-a-way-to-have-techdebt-still-be-resolved-in-the-sprint.md@af045ec80381fef9a8d8dd68d7216b01825455bd8cb6be16507ecb809ffc8fa4
 tasks/.archive/2025-07-22/work/make-remote-access-button-peristant.md@42c5a16b08e3b621c0cf1e8631f5bda225bfc9f1105c5ec39277d8065cc37d8f
-tasks/.archive/2025-07-22/work/retro.md@11947a0bffb325abe6f435bb77170837a4b48ae37cb806e05736a6d4d6dfbde9
+tasks/.archive/2025-07-22/work/retro.md@a781385f6eca704a7bb8f3be99a22ae37b5d9aa582d0ed8f18cf20306ee65acd
 tasks/.archive/2025-07-22/work/talk-with-ben-about-stylecop-maybe-he-can-try-a-bit.md@01198241e57d88cbfc0ab58cda85bf9021ffc478577957402089d6ad5a31241a
 tasks/.archive/2025-07-22/work/talk-with-soeren-about-tech-debt-and-how-to-continue-with-it.md@6069959b2454358d0de6a783d99c1118b50d4a1259e0440b2731e8d420e351aa
 tasks/.archive/2025-07-22/work/update-my-retro-tasks-maybe-move-them-into-daily-instead.md@5664a2acdd02482188415fc6044588d9174131931fe90dfbcac0c15f9b320b93
@@ -4610,11 +4610,15 @@ tasks/.archive/2026-12-04/private/decide-for-archipelago-game-and-try-setup.md@f
 tasks/.archive/2026-12-04/private/handle-dennis-meetings.md@0b28fb84f977033fc7e70b5898557917d6a40b2de7083dd300f3c8f49008cfc4
 tasks/.archive/2026-12-04/private/handle-friend-meetup-around-christmas.md@0ab8a8ec97a001ae667b60d25d8b6d9136e7498a38610bf805e646ba32df1598
 tasks/.archive/2026-12-04/work/find-out-a-good-way-to-let-ai-know-about-general-coding-standards.md@52a030077d890e4708a20ad6f5a94fadc3213a104ca182c081479fb9a3070d7f
+tasks/.archive/2026-12-07/work/create-ticket-for-7d-retentiuon-for-kafka.md@33255f5f9f6cf3d8943ab917deb737e38393491da7d0e588e130446b643e6808
+tasks/.archive/2026-12-08/work/check-skov-farms-and-delete-them.md@d7d887c1953a7af09152c342349164aadb75f5a612e2bb4ae832c1b9252f9af2
 tasks/homelab/setup-backup-for-git-and-point-private-notes-to-it.md@fe2d6a9c8a4ccb7e973cfec9330bb0649d9f4d6dcfdd4347769f300f458a3007
 tasks/homelab/try-running-a-fully-automatons-ai-agent-to-pr-setup-for-homelab-dashboard.md@b4095cfb572d63104dd35dc24fb9326d7d09f684336ce53b75907199b22b63d0
 tasks/private/check-with-luisa-etc-what-things-are-paid-now-in-dentist.md@09d48964dca96ffe15352472a7a0d5a1e2ea9c26468fb5077025f0c48ccecb68
 tasks/private/get-feet-appointment.md@1b7d92cd341917b4a4d25971b7d91b0bb063a422b4f17a78f9cb59a1f034983f
 tasks/private/handle-finances-and-insurance.md@c4732c8dd5500cafefe8b2504dfd3537489274e50644454870d0bac92e822ff7
-tasks/work/check-skov-farms-and-delete-them.md@d7d887c1953a7af09152c342349164aadb75f5a612e2bb4ae832c1b9252f9af2
+tasks/work/check-if-ai-can-help-with-our-dotnet-formatting-issue.md@a84f178ad8fcf9ce061481e1c1b1c3d0f0cdebfc36614d1ae5c20733c47a1f0a
+tasks/work/check-philip-bifrost-pr.md@d60d5d63a8c50af37f27852044f9684552756c298eb0be5a734fdaa2bacf9211
+tasks/work/install-slack-on-private-phone.md@bb838b1e3d026378bbfe9a0be712bd404ed89e9ad9e1da0a8b8340202213e488
 tasks/work/put-times-into-jira.md@7fb03ecdc986754d9aa3cbc2b61eb4a6788cf1e8d3b82ea08c1e9af42bd95f17
 tasks/work/reserve-desk.md@dcc1cb3b940f04eecee9127c9af4fea8e7f96078201b6333a4d6ad5b06a1d8f1
