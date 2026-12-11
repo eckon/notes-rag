@@ -4612,13 +4612,14 @@ tasks/.archive/2026-12-04/private/handle-friend-meetup-around-christmas.md@0ab8a
 tasks/.archive/2026-12-04/work/find-out-a-good-way-to-let-ai-know-about-general-coding-standards.md@52a030077d890e4708a20ad6f5a94fadc3213a104ca182c081479fb9a3070d7f
 tasks/.archive/2026-12-07/work/create-ticket-for-7d-retentiuon-for-kafka.md@33255f5f9f6cf3d8943ab917deb737e38393491da7d0e588e130446b643e6808
 tasks/.archive/2026-12-08/work/check-skov-farms-and-delete-them.md@d7d887c1953a7af09152c342349164aadb75f5a612e2bb4ae832c1b9252f9af2
+tasks/.archive/2026-12-10/work/check-philip-bifrost-pr.md@d60d5d63a8c50af37f27852044f9684552756c298eb0be5a734fdaa2bacf9211
+tasks/.archive/2026-12-10/work/handle-vacations-to-exclude-the-17th.md@58753a8304c9ce2d3d353222f23203383a3c1e52d2e624c3c77bc0118d612194
 tasks/homelab/setup-backup-for-git-and-point-private-notes-to-it.md@fe2d6a9c8a4ccb7e973cfec9330bb0649d9f4d6dcfdd4347769f300f458a3007
 tasks/homelab/try-running-a-fully-automatons-ai-agent-to-pr-setup-for-homelab-dashboard.md@b4095cfb572d63104dd35dc24fb9326d7d09f684336ce53b75907199b22b63d0
 tasks/private/check-with-luisa-etc-what-things-are-paid-now-in-dentist.md@09d48964dca96ffe15352472a7a0d5a1e2ea9c26468fb5077025f0c48ccecb68
 tasks/private/get-feet-appointment.md@1b7d92cd341917b4a4d25971b7d91b0bb063a422b4f17a78f9cb59a1f034983f
 tasks/private/handle-finances-and-insurance.md@c4732c8dd5500cafefe8b2504dfd3537489274e50644454870d0bac92e822ff7
 tasks/work/check-if-ai-can-help-with-our-dotnet-formatting-issue.md@a84f178ad8fcf9ce061481e1c1b1c3d0f0cdebfc36614d1ae5c20733c47a1f0a
-tasks/work/check-philip-bifrost-pr.md@d60d5d63a8c50af37f27852044f9684552756c298eb0be5a734fdaa2bacf9211
 tasks/work/install-slack-on-private-phone.md@bb838b1e3d026378bbfe9a0be712bd404ed89e9ad9e1da0a8b8340202213e488
 tasks/work/put-times-into-jira.md@7fb03ecdc986754d9aa3cbc2b61eb4a6788cf1e8d3b82ea08c1e9af42bd95f17
 tasks/work/reserve-desk.md@dcc1cb3b940f04eecee9127c9af4fea8e7f96078201b6333a4d6ad5b06a1d8f1
