@@ -173,7 +173,7 @@ private/path-of-exile/poe1_3-27.md@015da6d1086f6f3c286f7f93a450386f193ca6e2bc34a
 private/path-of-exile/poe1_3-28.md@9543dc62e5c43496dae8795b922960957d580facb46ef0fc35baf67e78e2545a
 private/path-of-exile/poe1_3-29.md@2e921db6a716451f14d6b5987d18a9acbd455bd862f65845ba3db113adb39fbe
 private/path-of-exile/poe1_3-30.md@8c20a7dc98b9ed2c5666f7f46bb01fc98564a0b8f00ad7a8e9439cb90d9c97d6
-private/path-of-exile/poe2.md@d57a0e3838dbc1cbbf69a470ff33071da247604693b5c620ef3e6c98df4a1765
+private/path-of-exile/poe2.md@9a78d13a9f5e2f694fb5020336c68f2a72e8b01cf103d7489dbd2b53cb4c34ab
 private/path-of-exile/poe2_0-3.md@ba5cf52da8df047f47aadc37701970a263a999a1e64db9a72cac3091a76c20c7
 private/path-of-exile/poe2_0-5.md@a024b7025ba454d07b0bca426924eedd0bfc8ea7a95936d9d347b78dc8a59bef
 private/path-of-exile/poe2_1-0.md@3b8cb7b7fbc7904fbce9c0c59adb4662f67d81bb9e4a97afb77f1afc29d27b8b
